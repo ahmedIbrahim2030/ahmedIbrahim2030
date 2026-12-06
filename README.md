@@ -1,21 +1,21 @@
 <!-- Put this file in your repo: ahmedIbrahim2030/ahmedIbrahim2030 as README.md -->
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Ahmed%20Ibrahim&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud%20%7C%20DevOps%20%7C%20Backend%20Engineer&descSize=20&descAlignY=58)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Ahmed%20Ibrahim&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud%20%7C%20DevOps%20%7C%20Full-Stack%20Developer&descSize=20&descAlignY=58)
 ![hi](https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif)
 
 # Hey, I'm Ahmed Ibrahim!
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Cloud+%26+Backend+Engineer;Terraform+%7C+Ansible+%7C+Docker+%7C+Kubernetes;AWS+%26+Azure+Infrastructure;Node.js+%7C+Express+%7C+MongoDB;Based+in+Matrouh,+Egypt)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Cloud+%26+Full-Stack+Developer;Terraform+%7C+Ansible+%7C+Docker+%7C+Kubernetes;AWS+%26+Azure+Infrastructure;React+%7C+Next.js+%7C+Supabase;Node.js+%7C+Express+%7C+MongoDB;Based+in+Matrouh,+Egypt)](https://git.io/typing-svg)
 
 ---
 
 ## 🚀 About Me
 
-Computer Science graduate focused on **Cloud & DevOps**, with hands-on experience in **AWS, Terraform, Docker, Kubernetes, and CI/CD**. I also build **production-ready backend applications** with **Node.js, Express, and MongoDB**. Passionate about building scalable, reliable, and automated systems.
+Computer Science graduate focused on **Cloud & DevOps**, with hands-on experience in **AWS, Terraform, Docker, Kubernetes, and CI/CD**. I also build **full-stack web applications** with **React, Next.js, Node.js, Express, and MongoDB**. Passionate about building scalable, reliable, and automated systems.
 
 - 🏢 Working at **Alamein International University** in **Matrouh, Egypt**
 - 🎯 Looking for my first **DevOps / Cloud Engineering** role (remote internships or entry-level)
-- 💬 Ask me about **Cloud infrastructure design, DevOps practices, automation with Terraform and Ansible, and REST API development**
+- 💬 Ask me about **Cloud infrastructure design, DevOps practices, automation with Terraform and Ansible, React, and REST API development**
 
 ---
 
@@ -29,6 +29,30 @@ Computer Science graduate focused on **Cloud & DevOps**, with hands-on experienc
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-Shell%20Scripting-4EAA25?style=flat-square)
+
+### ⚛️ Frontend Development
+
+![frontend](https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,styledcomponents,vite,supabase,vercel&theme=dark)
+
+![React](https://img.shields.io/badge/React-Hooks%20·%20Context%20API-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-App%20Router-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Router](https://img.shields.io/badge/React%20Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+![React Query](https://img.shields.io/badge/React%20Query-Server%20State-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**What I practiced:**
+- Component-driven UIs with **props, state, and controlled forms**
+- Hooks: `useState`, `useEffect`, `useRef`, `useReducer`, and **custom hooks**
+- State management with **Context API**, **Redux Toolkit**, and **React Query**
+- Client-side routing with **React Router**
+- Styling with **CSS Modules**, **styled-components**, and **Tailwind CSS**
+- Performance optimization: `memo`, `useMemo`, `useCallback`, **code splitting**
+- Advanced patterns: **compound components**, render props, higher-order components
+- **Next.js**: Server and Client Components, **Server Actions**, data fetching and caching, **authentication with NextAuth**
+- Charts with **Recharts** and deployment on **Vercel**
 
 ### 🟢 Backend Development
 
@@ -129,7 +153,15 @@ Computer Science graduate focused on **Cloud & DevOps**, with hands-on experienc
 
 ---
 
-## 📌 Featured Project
+## 📌 Featured Projects
+
+### 🏡 The Wild Oasis — Guest Website
+Customer-facing website for a luxury cabin hotel, built with **Next.js**, with cabin browsing and a guest area.
+🔗 [Live Demo](https://the-wild-oasis-website-peach-two.vercel.app/)
+
+### 📊 The Wild Oasis — Hotel Management Dashboard
+Internal app for hotel staff to manage bookings and cabins, built with **React and Supabase**.
+🔗 [Live Demo](https://the-wild-oasis-iota-flax.vercel.app/login)
 
 ### 🌲 [Natours-App](https://github.com/ahmedIbrahim2030/Natours-App)
 Production-ready tour booking application built with **Node.js, Express, MongoDB, and Mongoose**. Includes JWT authentication, role-based authorization, Stripe payments, Mapbox geolocation, email notifications, and a full REST API.
