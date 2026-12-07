@@ -15,6 +15,7 @@ Computer Science graduate focused on **Cloud & DevOps**, with hands-on experienc
 
 - 🏢 Working at **Alamein International University** in **Matrouh, Egypt**
 - 🎯 Looking for my first **DevOps / Cloud Engineering** role (remote internships or entry-level)
+- 🌐 Check out my portfolio: [portfolio-web-app-vert.vercel.app](https://portfolio-web-app-vert.vercel.app/)
 - 💬 Ask me about **Cloud infrastructure design, DevOps practices, automation with Terraform and Ansible, React, and REST API development**
 
 ---
@@ -170,6 +171,7 @@ Production-ready tour booking application built with **Node.js, Express, MongoDB
 
 ## 🔗 Connect with me
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-web-app-vert.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aahmedibrahim.2028@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-ibrahim-20a283349)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedIbrahim2030)
