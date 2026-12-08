@@ -162,7 +162,7 @@ Customer-facing website for a luxury cabin hotel, built with **Next.js**, with c
 
 ### 📊 The Wild Oasis — Hotel Management Dashboard
 Internal app for hotel staff to manage bookings and cabins, built with **React and Supabase**.
-🔗 [Live Demo](https://the-wild-oasis-iota-flax.vercel.app/login)
+🔗 [Live Demo](https://the-wild-oasis-iota-flax.vercel.app/)
 
 ### 🌲 [Natours-App](https://github.com/ahmedIbrahim2030/Natours-App)
 Production-ready tour booking application built with **Node.js, Express, MongoDB, and Mongoose**. Includes JWT authentication, role-based authorization, Stripe payments, Mapbox geolocation, email notifications, and a full REST API.
