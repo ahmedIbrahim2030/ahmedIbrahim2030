@@ -13,7 +13,7 @@
 
 Computer Science graduate focused on **Cloud & DevOps**, with hands-on experience in **AWS, Terraform, Docker, Kubernetes, and CI/CD**. I also build **full-stack web applications** with **React, Next.js, Node.js, Express, and MongoDB**. Passionate about building scalable, reliable, and automated systems.
 
-- 🏢 Bachelor degree Computer Science from **Alamein International University** in **Alamien, Egypt**
+- 🏢 Bachelor's Degree in Computer Science from **Alamein International University**, **Alamien, Egypt**
 - 🎯 Looking for my first **DevOps / Cloud Engineering** role (remote internships or entry-level)
 - 🌐 Check out my portfolio: [portfolio-web-app-vert.vercel.app](https://portfolio-web-app-vert.vercel.app/)
 - 💬 Ask me about **Cloud infrastructure design, DevOps practices, automation with Terraform and Ansible, React, and REST API development**
